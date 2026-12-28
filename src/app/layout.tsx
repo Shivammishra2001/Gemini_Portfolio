@@ -14,11 +14,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "Shivam Mishra - Full Stack Software Engineer | Professional Portfolio",
+    default: "Shivam Mishra - Full Stack .NET Developer | Professional Portfolio",
     template: "%s | Shivam Mishra Portfolio"
   },
-  description: "Professional portfolio of Shivam Mishra - Full Stack Software Engineer. 3+ years engineering secure, scalable enterprise systems with .NET Core, C#, SQL Server and Strapi CMS.",
-  keywords: ["Shivam Mishra","Full Stack Software Engineer","ASP.NET Core","C#","Entity Framework","SQL Server","REST API","Full-stack Developer","Developer Portfolio"],
+  description: "Professional portfolio of Shivam Mishra - Full Stack .NET Developer. 3+ years building scalable enterprise applications across healthcare, logistics, FMCG and retail with C#, .NET Core, ASP.NET Core Web API, Next.js, React.js, SQL Server and Azure.",
+  keywords: ["Shivam Mishra","Full Stack .NET Developer","ASP.NET Core","C#",".NET Core","Entity Framework","SQL Server","REST API","Microservices","Next.js","React.js","Azure","Docker","Full-stack Developer","Developer Portfolio"],
   authors: [
     {
       name: "Shivam Mishra",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://your-domain.com/",
-    title: "Shivam Mishra - Full Stack Software Engineer | Professional Portfolio",
-    description: "Professional portfolio of a Full Stack Software Engineer: enterprise systems, REST APIs and SaaS products.",
+    title: "Shivam Mishra - Full Stack .NET Developer | Professional Portfolio",
+    description: "Professional portfolio of a Full Stack .NET Developer: enterprise systems, REST APIs and SaaS products.",
     siteName: "Shivam Mishra Portfolio",
     images: [
       {
@@ -57,8 +57,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Shivam Mishra - Full Stack Software Engineer",
-    description: "Professional portfolio of a Full Stack Software Engineer: enterprise systems, REST APIs and SaaS products.",
+    title: "Shivam Mishra - Full Stack .NET Developer",
+    description: "Professional portfolio of a Full Stack .NET Developer: enterprise systems, REST APIs and SaaS products.",
     creator: "@shivam1301",
     site: "@shivam1301",
     images: [{
@@ -104,7 +104,7 @@ export default function RootLayout({
               "@context": "https://schema.org",
               "@type": "Person",
               "name": "Shivam Mishra",
-              "jobTitle": "Full Stack Software Engineer",
+              "jobTitle": "Full Stack .NET Developer",
               "url": "https://your-domain.com/",
               "image": "https://your-domain.com/profile.jpeg",
               "sameAs": ["https://github.com/Shivammishra2001", "https://linkedin.com/in/shivam1301"],
@@ -117,7 +117,7 @@ export default function RootLayout({
                 "name": "Millennium Institute of Technology and Science"
               },
               "knowsAbout": [".NET Core","ASP.NET MVC","C#","Entity Framework Core","SQL Server","REST APIs","JavaScript"],
-              "description": "Full Stack Software Engineer experienced in secure, scalable web applications with ASP.NET Core and SQL Server."
+              "description": "Full Stack .NET Developer with 3+ years building scalable enterprise applications with C#, .NET Core, ASP.NET Core Web API, Next.js, React.js, SQL Server and Azure."
             })
           }}
         />
